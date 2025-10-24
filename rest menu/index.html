@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>IndiTaste • Photo Menu</title>
+  <meta name="theme-color" content="#6a4df5" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="back-blob"></div>
+  <div class="back-blob two"></div>
+  <div class="app">
+    <header class="nav" aria-label="Top navigation">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">
+          <svg viewBox="0 0 64 64" role="img" aria-label="Logo">
+            <defs>
+              <linearGradient id="g1" x1="0" x2="1">
+                <stop offset="0" stop-color="#ffffff" stop-opacity=".9"/>
+                <stop offset="1" stop-color="#cfd5ff" stop-opacity=".9"/>
+              </linearGradient>
+            </defs>
+            <circle cx="32" cy="32" r="24" fill="url(#g1)" />
+            <circle cx="32" cy="32" r="18" fill="#f8f9ff" />
+            <path d="M18 40c4-6 24-6 28 0" fill="none" stroke="#7b66ff" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="24" cy="28" r="3" fill="#ef5c92"/>
+            <circle cx="40" cy="26" r="2.5" fill="#ffd166"/>
+          </svg>
+        </div>
+        <div>
+          <h1>IndiTaste Menu</h1>
+          <p>Creative photo menu • ₹ Rupees</p>
+        </div>
+      </div>
+      <div class="actions">
+        <div class="pill" role="search">
+          <span class="icon" aria-hidden="true">🔎</span>
+          <input id="q" type="search" placeholder="Search dishes, e.g., dosa" aria-label="Search dishes" />
+        </div>
+        <div>
+          <div class="switch" id="vegOnly" data-on="false" role="switch" aria-checked="false" aria-label="Veg only toggle">
+            <div class="knob"></div>
+          </div>
+          <div class="switch-label" style="text-align:center; margin-top:6px;">Veg only</div>
+        </div>
+      </div>
+    </header>
+
+    <div class="chips" role="tablist" aria-label="Categories">
+      <div class="chip" role="tab" data-cat="All" data-active="true">All</div>
+      <div class="chip" role="tab" data-cat="Starters">Starters</div>
+      <div class="chip" role="tab" data-cat="Mains">Mains</div>
+      <div class="chip" role="tab" data-cat="Breads">Breads</div>
+      <div class="chip" role="tab" data-cat="Desserts">Desserts</div>
+      <div class="chip" role="tab" data-cat="Beverages">Beverages</div>
+    </div>
+
+    <section id="menu" class="grid" aria-live="polite"></section>
+    <div id="empty" class="empty" hidden>No dishes match your filters. Try clearing search or category.</div>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
